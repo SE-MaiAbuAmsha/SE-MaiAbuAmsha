@@ -19,15 +19,6 @@ Learning frontend development, one project at a time.
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42" alt="Git">
 </p>
 
-## 📁 Projects
-
-Practice projects I built while learning frontend development.
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🌿 [Green-Haven](https://se-maiabuamsha.github.io/Green-Haven/) | Indoor plant shop | HTML, CSS, JS|
-| 🛒 [ecommerce-product-page](https://se-maiabuamsha.github.io/ecommerce-product-page/) | Product page layout practice | CSS |
-
 ## 📚 Currently learning
 
 - ⚡ JavaScript (DOM, async)
