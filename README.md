@@ -21,7 +21,7 @@ Learning frontend development, one project at a time.
 
 ##  Currently learning
 
--  JavaScript (DOM, async)
+-  JavaScript 
 -  React
 -  Git & GitHub
 
