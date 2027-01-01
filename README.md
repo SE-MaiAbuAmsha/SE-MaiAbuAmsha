@@ -9,7 +9,7 @@ Learning frontend development, one project at a time.
 
 ---
 
-## 🛠️ Tech I'm learning
+##  Tech I'm learning
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="42" alt="HTML5">
